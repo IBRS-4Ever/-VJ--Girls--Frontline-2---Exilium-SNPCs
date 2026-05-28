@@ -156,10 +156,11 @@ Subtitle_Base_Table["vo/jp/vector/idle2.wav"] = {
 Subtitle_Base_Table["vo/jp/vector/idle3.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
-	Subtitle = { -- ID: 127593
-		["schinese"] = "……我成为404的2队队长，只是因为可露凯一次偶然的错误判断。", 
-		["default"] = "...I became Squad 404's team 2 leader only because of a random misjudgement from Klukai.", 
+	Subtitle = {
+		["schinese"] = "……我成为404的2队队长，只是因为可露凯一次偶然的错误判断。",
+		["default"] = "...I became H.I.D.E. 404's Team B's squad leader only because of a random misjudgement from Klukai.",
 		["japanese"] = "……あたしを2番隊の隊長にしたのは、クルカイの数少ない判断ミス。",
+		["korean"] = "...날 2팀 대장으로 세우다니, 클루카이도 실수라는 걸 하는구나.",
 	},
 }
 
@@ -184,20 +185,22 @@ Subtitle_Base_Table["vo/jp/vector/idle5.wav"] = {
 Subtitle_Base_Table["vo/jp/vector/idle6.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
-	Subtitle = { -- ID: 127594
-		["schinese"] = "人类见面都喜欢寒暄，是因为精力过剩无处消耗，还是人类天生就喜欢这种无意义的仪式？", 
-		["default"] = "Do humans like exchanging pleasantries when they meet because of an overabundance of energy with nowhere to expend it, or is it because humans are just naturally drawn to such meaningless formalities?", 
+	Subtitle = {
+		["schinese"] = "人类见面都喜欢寒暄，是因为精力过剩无处消耗，还是人类天生就喜欢这种无意义的仪式？",
+		["default"] = "Do humans like exchanging pleasantries when they meet because of an overabundance of energy with nowhere to expend it, or is it because humans are just naturally drawn to such meaningless formalities?",
 		["japanese"] = "人間は他愛もない世間話をするのが好きなようだけど、余程気力が有り余ってるってこと……？",
+		["korean"] = "인간은 별 내용도 없는 대화를 하는 걸 좋아하던데, 그렇게 에너지가 남아도는 거야...?",
 	},
 }
 
 Subtitle_Base_Table["vo/jp/vector/idle7.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
-	Subtitle = { -- ID: 127595
-		["schinese"] = "闪电和可露凯作为队长的风格截然不同，但都很有效，嗯……我可以借鉴的地方很多……", 
+	Subtitle = {
+		["schinese"] = "闪电和可露凯作为队长的风格截然不同，但都很有效，嗯……我可以借鉴的地方很多……",
 		["default"] = "Groza and Klukai are obviously different in their styles of leadership, but both are effective leaders. Hmm... There is much I can learn from them...",
 		["japanese"] = "グローザとクルカイは隊長像が異なるけど、どちらも参考になる……",
+		["korean"] = "그로자랑 클루카이는 대장으로서 스타일은 각자 다르지만, 둘 다 참고할만한 점이 많아...",
 	},
 }
 
@@ -213,10 +216,11 @@ Subtitle_Base_Table["vo/jp/vector/idle8.wav"] = {
 Subtitle_Base_Table["vo/jp/vector/idle9.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
-	Subtitle = { -- ID: 127596
-		["schinese"] = "不是乌琪总跟着我，而是我一直跟着乌琪。听起来很奇怪吧，但这就是我维持友谊的做法了。", 
-		["default"] = "It's not that Ruchey is always following me, it's me always following Ruchey. It probably sounds weird, but this is how I maintain me friendship with her.",
-		["japanese"] = "ルチェーがあたしに付きまとってるんじゃない、むしろ逆。変に聞こえるかもしれないけど、これがあたしなりの友達との付き合い方なの。", 
+	Subtitle = {
+		["schinese"] = "不是乌琪总跟着我，而是我一直跟着乌琪。听起来很奇怪吧，但这就是我维持友谊的做法了。",
+		["default"] = "It's not that Ruchey is always following me, it's me always following Ruchey. It probably sounds weird, but this is how I maintain my friendship with her.",
+		["japanese"] = "ルチェーがあたしに付きまとってるんじゃない、むしろ逆。変に聞こえるかもしれないけど、これがあたしなりの友達との付き合い方なの。",
+		["korean"] = "루체가 나한테 달라붙어 있는 게 아니야. 오히려 그 반대지. 이상하게 들릴지도 모르겠지만, 이게 나 나름대로 우정을 나누는 방식이야.",
 	},
 }
 

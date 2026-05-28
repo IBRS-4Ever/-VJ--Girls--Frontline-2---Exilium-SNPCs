@@ -64,8 +64,6 @@ ENT.GF2_Class_URNC = false
 
 ENT.Character = false
 
-local CollisionGroup
-
 function ENT:GF2_CustomInitialize() end
 function ENT:GF2_CustomOnThink() end
 function ENT:GF2_CustomOnThink_AiEnabled() end
@@ -171,6 +169,7 @@ function ENT:GiveShield()
 end
 
 function ENT:Init()
+	self:SetCollisionGroup(COLLISION_GROUP_PASSABLE_DOOR)
 	if !self.Weapon_FindCoverOnReload then self.Weapon_FindCoverOnReload = GetConVar("vj_gf2_npc_find_cover_on_reload"):GetBool() end
 	if !self.UsePoseParameterMovement and self.Model_PM then
 		self.UsePoseParameterMovement = GetConVar("vj_gf2_npc_use_pose_parameter_movement"):GetBool()
@@ -210,17 +209,8 @@ function ENT:Init()
 		self.VJ_NPC_Class[#self.VJ_NPC_Class + 1] = "CLASS_RU_MILITARY" -- GFL KCCO(SSO)
 	end
 	if self.GF2_Class_Varjagers then self.VJ_NPC_Class[#self.VJ_NPC_Class + 1] = "CLASS_GIRLS_FRONTLINE_Varjagers" end
-	CollisionGroup = self:GetCollisionGroup()
 	self:SetUpSoundTable()
 	self:GF2_CustomInitialize()
-end
-
-function ENT:OnFollow(status, ent)
-	if status == "Start" then
-		self:SetCollisionGroup(COLLISION_GROUP_PASSABLE_DOOR)
-	else
-		self:SetCollisionGroup(CollisionGroup)
-	end
 end
 
 function ENT:OnThink()

@@ -4,6 +4,7 @@ local CharacterName = {
 	["schinese"] = "埃芙：",
 	["default"] = "Alva: ",
 	["japanese"] = "アルヴァ：",
+	["korean"] = "앨바: ",
 }
 local CharacterColor = Color(90,90,130)
 

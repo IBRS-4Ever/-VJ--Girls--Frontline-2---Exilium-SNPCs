@@ -44,8 +44,8 @@ Subtitle_Base_Table["vo/jp/colphne/die2.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "还不能……！", 
-		["default"] = "Not yet...!", 
+		["schinese"] = "还不能……！",
+		["default"] = "Not yet...!",
 	},
 }
 
@@ -64,8 +64,8 @@ Subtitle_Base_Table["vo/jp/colphne/follow1.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "知道啦~", 
-		["default"] = "I hear you~", 
+		["schinese"] = "知道啦~",
+		["default"] = "I hear you~",
 	},
 }
 
@@ -84,8 +84,8 @@ Subtitle_Base_Table["vo/jp/colphne/follow3.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = { -- ID: 78276
-		["schinese"] = "唔，今天要做什么呢？", 
-		["default"] = "Hmm, what to do today?", 
+		["schinese"] = "唔，今天要做什么呢？",
+		["default"] = "Hmm, what to do today?",
 		["japanese"] = "うーん、今日は何しましょっか？",
 	},
 }
@@ -94,8 +94,8 @@ Subtitle_Base_Table["vo/jp/colphne/get_heal1.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = { -- ID: 78277
-		["schinese"] = "啊、谢啦~", 
-		["default"] = "Ah, thanks~", 
+		["schinese"] = "啊、谢啦~",
+		["default"] = "Ah, thanks~",
 		["japanese"] = "あ、ありがとうございまーす！",
 	},
 }
@@ -104,8 +104,8 @@ Subtitle_Base_Table["vo/jp/colphne/get_heal2.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "嗯，嗯！", 
-		["default"] = "Mhm!", 
+		["schinese"] = "嗯，嗯！",
+		["default"] = "Mhm!",
 	},
 }
 
@@ -113,8 +113,8 @@ Subtitle_Base_Table["vo/jp/colphne/get_heal3.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = { -- ID: 78278
-		["schinese"] = "哎？可以吗~", 
-		["default"] = "Huh? Can it be like this~", 
+		["schinese"] = "哎？可以吗~",
+		["default"] = "Huh? Can it be like this~",
 		["japanese"] = "え？いいんですかぁ？",
 	},
 }
@@ -134,8 +134,8 @@ Subtitle_Base_Table["vo/jp/colphne/get_heal5.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "感觉还不错~", 
-		["default"] = "Feels good~", 
+		["schinese"] = "感觉还不错~",
+		["default"] = "Feels good~",
 	},
 }
 
@@ -143,8 +143,8 @@ Subtitle_Base_Table["vo/jp/colphne/hit6.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "呃……还不能……！", 
-		["default"] = "Err... Not yet...!", 
+		["schinese"] = "呃……还不能……！",
+		["default"] = "Err... Not yet...!",
 	},
 }
 
@@ -185,7 +185,7 @@ Subtitle_Base_Table["vo/jp/colphne/idle4.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "嗯……原来是这样……唉？人家在研究纳美西丝的占卜哦，嗯~需不需要帮指挥官预测一下，什么时候会比较倒霉？", 
+		["schinese"] = "嗯……原来是这样……唉？人家在研究纳美西丝的占卜哦，嗯~需不需要帮指挥官预测一下，什么时候会比较倒霉？",
 	},
 }
 
@@ -193,7 +193,7 @@ Subtitle_Base_Table["vo/jp/colphne/idle5.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "闪电队长真的很帅气，而且还很温柔，就像是……姐姐那样……", 
+		["schinese"] = "闪电队长真的很帅气，而且还很温柔，就像是……姐姐那样……",
 	},
 }
 
@@ -201,7 +201,7 @@ Subtitle_Base_Table["vo/jp/colphne/idle6.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "这里加快一拍是不是比较好？嗯嗯，对，就这样。啊，指挥官，是维普蕾的新秘籍哦。喂，指挥官？", 
+		["schinese"] = "这里加快一拍是不是比较好？嗯嗯，对，就这样。啊，指挥官，是维普蕾的新秘籍哦。喂，指挥官？",
 	},
 }
 
@@ -220,7 +220,7 @@ Subtitle_Base_Table["vo/jp/colphne/idle8.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "克罗丽科，纳美西丝，记下了，记下了，最佳拍档养成计划。", 
+		["schinese"] = "克罗丽科，纳美西丝，记下了，记下了，最佳拍档养成计划。",
 	},
 }
 
@@ -239,7 +239,7 @@ Subtitle_Base_Table["vo/jp/colphne/idle10.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "没什么没什么，大家感情真好。嗯，如果我是美玲，可能指挥官已经……", 
+		["schinese"] = "没什么没什么，大家感情真好。嗯，如果我是美玲，可能指挥官已经……",
 	},
 }
 
@@ -291,8 +291,8 @@ Subtitle_Base_Table["vo/jp/colphne/unfollow1.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "指挥官……还真是……", 
-		["default"] = "Commander... You really love to joke around...", 
+		["schinese"] = "指挥官……还真是……",
+		["default"] = "Commander... You really love to joke around...",
 	},
 }
 
@@ -300,8 +300,8 @@ Subtitle_Base_Table["vo/jp/colphne/unfollow2.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "呜……", 
-		["default"] = "QAQ...", 
+		["schinese"] = "呜……",
+		["default"] = "QAQ...",
 	},
 }
 
@@ -364,7 +364,7 @@ Subtitle_Base_Table["vo/jp/colphne/player_sight6.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "指挥官我想……我……不，没什么，确定要继续问下去吗，指挥官？", 
+		["schinese"] = "指挥官我想……我……不，没什么，确定要继续问下去吗，指挥官？",
 	},
 }
 
@@ -383,7 +383,7 @@ Subtitle_Base_Table["vo/jp/colphne/player_sight8.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "指挥官最近是做了什么奇怪的事吗？啊啊，不，不是，这是个笨问题，可是指挥官看起来和之前不一样了，有种……啊，肯定是错觉。", 
+		["schinese"] = "指挥官最近是做了什么奇怪的事吗？啊啊，不，不是，这是个笨问题，可是指挥官看起来和之前不一样了，有种……啊，肯定是错觉。",
 	},
 }
 
@@ -391,7 +391,7 @@ Subtitle_Base_Table["vo/jp/colphne/player_sight9.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "指挥官，指挥官是不会抛弃同伴的，对吗？只是随便问问啦，但是答案是肯定的吗，指挥官？人家，哼，不许指挥官回答“会”！", 
+		["schinese"] = "指挥官，指挥官是不会抛弃同伴的，对吗？只是随便问问啦，但是答案是肯定的吗，指挥官？人家，哼，不许指挥官回答“会”！",
 	},
 }
 
@@ -410,7 +410,7 @@ Subtitle_Base_Table["vo/jp/colphne/player_sight11.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "哟哟，指挥官，人家做了蔓越莓巧克力呦，啊，指挥官这是什么表情啦，根据颜色和形状判断，味道不会差呦。总、总之，指挥官吃一点吧。", 
+		["schinese"] = "哟哟，指挥官，人家做了蔓越莓巧克力呦，啊，指挥官这是什么表情啦，根据颜色和形状判断，味道不会差呦。总、总之，指挥官吃一点吧。",
 	},
 }
 
@@ -429,6 +429,6 @@ Subtitle_Base_Table["vo/jp/colphne/player_sight13.wav"] = {
 	Speaker = CharacterName,
 	SpeakerColor = CharacterColor,
 	Subtitle = {
-		["schinese"] = "嗯……指挥官，人家刚刚做了很重要的决定呦，是……指挥官问人家是什么？指挥官会知道的，只要指挥官在这里……", 
+		["schinese"] = "嗯……指挥官，人家刚刚做了很重要的决定呦，是……指挥官问人家是什么？指挥官会知道的，只要指挥官在这里……",
 	},
 }
