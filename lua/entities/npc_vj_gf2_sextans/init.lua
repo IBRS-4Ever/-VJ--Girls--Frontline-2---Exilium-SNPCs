@@ -1,19 +1,21 @@
 AddCSLuaFile("shared.lua")
 include('shared.lua')
-ENT.GF2_Class_ELMO = false
-ENT.GF2_Class_PMC = true
-ENT.GF2_Class_GirardGroup = true
 local Name = "sextans"
+ENT.Character = Name
 local SndPrefix = "vo/jp/"..Name.."/"
 ENT.Model = "models/gf2/"..Name.."_combat.mdl"
 util.PrecacheModel(ENT.Model)
 ENT.StartHealth = GetConVarNumber("vj_gf2_"..Name.."_h")
 ENT.MeleeAttackDamage = GetConVarNumber("vj_gf2_"..Name.."_d")
 
-ENT.SoundTbl_OnPlayerSight = {SndPrefix.."alert1.wav",SndPrefix.."alert2.wav",SndPrefix.."alert3.wav",SndPrefix.."alert4.wav",SndPrefix.."alert5.wav"}
-ENT.SoundTbl_Alert = {SndPrefix.."alert1.wav",SndPrefix.."alert2.wav",SndPrefix.."alert3.wav",SndPrefix.."alert4.wav",SndPrefix.."alert5.wav"}
-ENT.SoundTbl_Pain = {SndPrefix.."hit1.wav",SndPrefix.."hit2.wav"}
-ENT.SoundTbl_OnKilledEnemy = {SndPrefix.."killed_enemy1.wav",SndPrefix.."killed_enemy2.wav"}
-ENT.SoundTbl_Death = {SndPrefix.."die1.wav"}
+ENT.SoundTbl_Death = {SndPrefix.."die1.wav",SndPrefix.."hit6.wav",SndPrefix.."hit7.wav"}
 
-ENT.AnimationSpeed = 1.25
+ENT.AnimationSpeed = 3
+
+ENT.TimeUntilMeleeAttackDamage = 0.1
+ENT.NextMeleeAttackTime = 0.1
+ENT.NextAnyAttackTime_Melee = 0.1
+
+function ENT:GF2_CustomOnTakeDamage_AfterDamage(dmginfo, hitgroup) 
+	dmginfo:ScaleDamage(0.25)
+end
