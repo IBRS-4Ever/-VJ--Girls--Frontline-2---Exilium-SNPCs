@@ -170,6 +170,7 @@ VJ.AddNPC("#vj_gf2_snpcs.Golyat_Fire","npc_vj_gf2_golyat_fire",vCatUnf)
 VJ.AddNPC("#vj_gf2_snpcs.Golyat_Ice","npc_vj_gf2_golyat_ice",vCatUnf)
 VJ.AddNPC("#vj_gf2_snpcs.Blusphere", "npc_vj_gf2_blusphere",vCatUnf)
 VJ.AddNPC("#vj_gf2_snpcs.Deichgraf", "npc_vj_gf2_deichgraf",vCatUnf)
+VJ.AddNPC("#vj_gf2_snpcs.Typhon", "npc_vj_gf2_typhon",vCatUnf)
 
 -- Weapons
 VJ.AddNPCWeapon("#weapon_vj_gf2_om50", "weapon_vj_gf2_om50", vCat)
