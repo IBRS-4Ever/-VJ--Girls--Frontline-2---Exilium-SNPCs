@@ -1,4 +1,4 @@
-GF2_DustyJournal = GF2_DustyJournal or {} -- don't touch
+GFL2_DustyJournal = GFL2_DustyJournal or {} -- don't touch
 
 local Story1 = [[Neural link check... No abnormalities
 Frame function check... No abnormalities
@@ -570,7 +570,7 @@ Only time will tell.
 
 Journal entry module... Closing... Confirmed.]]
 
-GF2_DustyJournal["colphne"] = {
+GFL2_DustyJournal["colphne"] = {
 	Series = "Twisted Smile"
 	Chapters = {
 		[1] = Story1,

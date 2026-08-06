@@ -1,4 +1,4 @@
-GF2_DustyJournal = GF2_DustyJournal or {} -- don't touch
+GFL2_DustyJournal = GFL2_DustyJournal or {} -- don't touch
 
 local Story1 = 
 
@@ -10,7 +10,7 @@ local Story4 =
 
 local Story5 = 
 
-GF2_DustyJournal["macqiato"] = {
+GFL2_DustyJournal["macqiato"] = {
 	Series = "Similar Traces"
 	Chapters = {
 		[1] = Story1,

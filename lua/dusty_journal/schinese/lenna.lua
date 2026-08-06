@@ -1,4 +1,4 @@
-GF2_DustyJournal = GF2_DustyJournal or {} -- don't touch
+GFL2_DustyJournal = GFL2_DustyJournal or {} -- don't touch
 
 local Story1 = [[心智链接确认……无异常
 素体机能确认……无异常
@@ -464,7 +464,7 @@ local Story5 = [[心智链接确认……无异常
 
 日志模块……关闭……已确认]]
 
-GF2_DustyJournal["lenna"] = {
+GFL2_DustyJournal["lenna"] = {
 	Series = "相似的痕迹"
 	Chapters = {
 		[1] = Story1,

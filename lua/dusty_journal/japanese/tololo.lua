@@ -1,4 +1,4 @@
-GF2_DustyJournal = GF2_DustyJournal or {} -- don't touch
+GFL2_DustyJournal = GFL2_DustyJournal or {} -- don't touch
 
 local Story1 = [[メンタルの接続を確認……異常なし。
 素体機能を確認……異常なし。
@@ -504,7 +504,7 @@ local Story5 = [[メンタルの接続を確認……異常なし。
 
 ログ閲覧を終了……確認。]]
 
-GF2_DustyJournal["tololo"] = {
+GFL2_DustyJournal["tololo"] = {
 	Series = "星観測"
 	Chapters = {
 		[1] = Story1,

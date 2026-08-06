@@ -1,4 +1,4 @@
-GF2_DustyJournal = GF2_DustyJournal or {} -- don't touch
+GFL2_DustyJournal = GFL2_DustyJournal or {} -- don't touch
 
 local Story1 = [[二级平层接入中……确认
 身份验证……识别名称……appr&{b=s;}!……通过
@@ -323,7 +323,7 @@ local Story5 = [[二级平层接入中……确认
 
 本地记录……关闭]]
 
-GF2_DustyJournal["charolic"] = {
+GFL2_DustyJournal["charolic"] = {
 	Series = "重逢演绎"
 	Chapters = {
 		[1] = Story1,
