@@ -7,3 +7,5 @@ ENT.Model = "models/gfl2/elmo/"..Name.."_combat.mdl"
 util.PrecacheModel(ENT.Model)
 ENT.StartHealth = GetConVarNumber("vj_gfl2_"..Name.."_h")
 ENT.MeleeAttackDamage = GetConVarNumber("vj_gfl2_"..Name.."_d")
+
+ENT.SoundTbl_Death = {SndPrefix.."die1.wav",SndPrefix.."die2.wav",SndPrefix.."hit6.wav",SndPrefix.."hit7.wav"}

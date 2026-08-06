@@ -9,3 +9,5 @@ ENT.StartHealth = GetConVarNumber("vj_gfl2_"..Name.."_h")
 ENT.MeleeAttackDamage = GetConVarNumber("vj_gfl2_"..Name.."_d")
 
 ENT.Element = "water"
+
+ENT.SoundTbl_Death = {SndPrefix.."die1.wav",SndPrefix.."die2.wav",SndPrefix.."hit6.wav",SndPrefix.."hit7.wav"}
