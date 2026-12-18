@@ -24,7 +24,7 @@ local AddNPC = function(name, class, category, extra, id)
 	if CLIENT and !killicon.Exists(class) then
 		VJ.AddKillIcon(class, name, VJ.KILLICON_DEFAULT)
 	end
-	duplicator.RegisterEntityClass(class, VJ.CreateDupe_NPC, "Class", "Equipment", "SpawnFlags", "Data")
+	duplicator.RegisterEntityClass(class, VJ.CreateDupe_NPC, "Id", "Class", "Equipment", "SpawnFlags", "Data")
 end
 
 local AddNPC_HUMAN = function(name, class, weapons, category, extra, id)

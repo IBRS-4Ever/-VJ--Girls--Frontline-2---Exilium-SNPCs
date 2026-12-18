@@ -38,7 +38,7 @@ function ENT:Tank_OnThinkActive()
 		end
 	end
 	if CurTime() > self.NextMissileAtkT then
-		if self.MissileCount < GetConVar("vj_gfl2_npc_deichgraf_missile_count"):GetInt() then
+		if self.MissileCount < GetConVar("vj_gfl2_npc_deichgraf_missile_count"):GetInt() and self:WaterLevel() != 3 then
 			local Pos = self:GetPos()
 			local Missile = ents.Create("obj_gfl2_deichgraf_missile_homing")
 			local M_Pos = Pos + self:GetForward()*MissilePos.x + self:GetRight()*MissilePos.y*(((self.MissileCount % 2 == 0) and -1) or 1) + self:GetUp()*MissilePos.z

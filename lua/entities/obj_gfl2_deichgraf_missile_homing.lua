@@ -103,7 +103,8 @@ end
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 function ENT:CustomOnThink()
-	if CurTime() < self.Time_BeforeRocketActive or self:WaterLevel() != 0 then return end
+	if CurTime() < self.Time_BeforeRocketActive then return end
+	if self:WaterLevel() == 3 then self:StopParticles() return end
 	local phys = self:GetPhysicsObject()
 	if !IsValid(phys) then return end
 
