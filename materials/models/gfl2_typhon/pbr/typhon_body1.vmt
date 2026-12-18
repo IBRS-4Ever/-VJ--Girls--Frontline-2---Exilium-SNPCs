@@ -1,0 +1,10 @@
+"PBR"
+{
+	"$basetexture" 	"models/gfl2_typhon/pbr/typhon_body1_d"
+	"$bumpmap" 		"models/gfl2_typhon/typhon_body1_n"
+	$model 1
+	"$mraotexture" 	"models/gfl2_typhon/pbr/typhon_body1_mrao"
+	$nocull 0
+	$alphatest 0
+	$translucent 0
+}

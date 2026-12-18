@@ -26,7 +26,7 @@ function ENT:GFL2_CustomOnThink_AiEnabled()
 	if (IsValid(self.Summoned_Arges) and IsValid(self.Summoned_Brontes) and IsValid(self.Summoned_Jord) and IsValid(self.Summoned_Surtr) and IsValid(self.Summoned_Steropes)) then return end
 	self:PlayAnim("signal_group", true, false, false)
 	if !IsValid(self.Summoned_Arges) then
-		local Arges = ents.Create("npc_vj_gfl2_arges")
+		local Arges = ents.Create("npc_vj_gfl2_urnc_arges")
 		Arges:SetPos(self:GetPos() + self:GetForward() * 50)
 		Arges:SetAngles(self:GetAngles())
 		Arges:SetOwner(self)
@@ -36,7 +36,7 @@ function ENT:GFL2_CustomOnThink_AiEnabled()
 		self.Summoned_Arges = Arges
 	end
 	if !IsValid(self.Summoned_Brontes) then
-		local Brontes = ents.Create("npc_vj_gfl2_brontes")
+		local Brontes = ents.Create("npc_vj_gfl2_urnc_brontes")
 		Brontes:SetPos(self:GetPos() + self:GetForward() * 50 + self:GetRight() * 50)
 		Brontes:SetAngles(self:GetAngles())
 		Brontes:SetOwner(self)
@@ -46,7 +46,7 @@ function ENT:GFL2_CustomOnThink_AiEnabled()
 		self.Summoned_Brontes = Brontes
 	end
 	if !IsValid(self.Summoned_Steropes) then
-		local Steropes = ents.Create("npc_vj_gfl2_steropes")
+		local Steropes = ents.Create("npc_vj_gfl2_urnc_steropes")
 		Steropes:SetPos(self:GetPos() + self:GetForward() * -50 + self:GetRight() * 50)
 		Steropes:SetAngles(self:GetAngles())
 		Steropes:SetOwner(self)
@@ -57,7 +57,7 @@ function ENT:GFL2_CustomOnThink_AiEnabled()
 	end
 	if !IsValid(self.Summoned_Surtr) then
 		local weapons = {"weapon_vj_gfl2_surtr_weapon1","weapon_vj_gfl2_surtr_weapon2"}
-		local Surtr = ents.Create("npc_vj_gfl2_surtr")
+		local Surtr = ents.Create("npc_vj_gfl2_urnc_surtr")
 		Surtr:SetPos(self:GetPos() + self:GetForward() * -50 + self:GetRight() * -50)
 		Surtr:SetAngles(self:GetAngles())
 		Surtr:SetOwner(self)
@@ -67,7 +67,7 @@ function ENT:GFL2_CustomOnThink_AiEnabled()
 		self.Summoned_Surtr = Surtr
 	end
 	if !IsValid(self.Summoned_Jord) then
-		local Jord = ents.Create("npc_vj_gfl2_jord")
+		local Jord = ents.Create("npc_vj_gfl2_urnc_jord")
 		Jord:SetPos(self:GetPos() + self:GetForward() * 50 + self:GetRight() * -50)
 		Jord:SetAngles(self:GetAngles())
 		Jord:SetOwner(self)

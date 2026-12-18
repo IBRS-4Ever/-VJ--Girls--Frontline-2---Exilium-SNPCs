@@ -6,7 +6,7 @@ SWEP.Base = "weapon_vj_gfl2_base"
 SWEP.PrintName = "#vj_gfl2_snpcs.weapon_pulse_smg"
 SWEP.Category = "GFL2"
 	-- Main Settings ---------------------------------------------------------------------------------------------------------------------------------------------
-SWEP.WorldModel = "models/weapons/w_arges_smg.mdl"
+SWEP.WorldModel = "models/prop/gfl2_arges_smg.mdl"
 util.PrecacheModel(SWEP.WorldModel)
 SWEP.HoldType = "smg"
 	-- NPC Settings ---------------------------------------------------------------------------------------------------------------------------------------------

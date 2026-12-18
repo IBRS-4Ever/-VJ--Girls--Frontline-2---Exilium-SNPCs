@@ -25,7 +25,7 @@ function ENT:Tank_OnThinkActive()
 	if !self:IsLineOfSightClear(Target) then return end
 	if self:GetPos():Distance(Target:GetPos()) < 512 and self.NextSpawnGolyatTimer < CurTime() then
 		if !IsValid(self.Deichgraf_Gloyat) then
-			local Golyat = ents.Create("npc_vj_gfl2_golyat_tank")
+			local Golyat = ents.Create("npc_vj_gfl2_pmc_golyat_tank")
 			Golyat:SetPos(self:GetParent():GetPos()+self:GetParent():GetUp()*50)
 			Golyat:SetAngles(self:GetAngles())
 			Golyat:SetOwner(self:GetParent())
@@ -40,7 +40,7 @@ function ENT:Tank_OnThinkActive()
 	if CurTime() > self.NextMissileAtkT then
 		if self.MissileCount < GetConVar("vj_gfl2_npc_deichgraf_missile_count"):GetInt() then
 			local Pos = self:GetPos()
-			local Missile = ents.Create("obj_gfl2_deichgraf_missile")
+			local Missile = ents.Create("obj_gfl2_deichgraf_missile_homing")
 			local M_Pos = Pos + self:GetForward()*MissilePos.x + self:GetRight()*MissilePos.y*(((self.MissileCount % 2 == 0) and -1) or 1) + self:GetUp()*MissilePos.z
 			Missile:SetPos(M_Pos)
 			Missile:SetAngles(self:GetAngles())
@@ -52,9 +52,9 @@ function ENT:Tank_OnThinkActive()
 			if IsValid(phys) then
 				phys:SetMass(10)
 				phys:Wake()
-				phys:AddAngleVelocity(Vector(math.Rand(500, 500), math.Rand(500, 500), math.Rand(500, 500)))
-				--phys:SetVelocity(self:GetUp()*3000)
-				phys:SetVelocity(VJ.CalculateTrajectory(self, Target, "Curve", Missile:GetPos(), 1, 10))
+				--phys:AddAngleVelocity(Vector(math.Rand(500, 500), math.Rand(500, 500), math.Rand(500, 500)))
+				phys:SetVelocity(self:GetUp()*3000)
+				--phys:SetVelocity(VJ.CalculateTrajectory(self, Target, "Curve", Missile:GetPos(), 1, 10))
 			end
 			self.MissileCount = self.MissileCount + 1
 			self.NextMissileAtkT = CurTime() + 0.1

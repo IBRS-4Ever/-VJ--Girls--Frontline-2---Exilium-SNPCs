@@ -26,7 +26,7 @@ ENT.DoesRadiusDamage = true
 ENT.RadiusDamageRadius = 250 
 ENT.RadiusDamage = 125 
 ENT.RadiusDamageUseRealisticRadius = true 
-ENT.RadiusDamageType = DMG_BLAST 
+ENT.RadiusDamageType = bit.bor(DMG_BLAST,DMG_AIRBOAT)
 ENT.RadiusDamageForce = 90 
 ENT.DecalTbl_DeathDecals = {"Scorch"}
 ENT.SoundTbl_OnCollide = {"sfx/cheeta_grenade_explode.wav"}
@@ -41,31 +41,29 @@ end
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 function ENT:CustomOnInitialize()
-	util.SpriteTrail( self, 0, Color( 255, 255, 255), false, 32, 0, 1, 1 / ( 15 + 1 ) * 0.5, "trails/laser" )
+	--util.SpriteTrail( self, 0, Color( 255, 255, 255), false, 32, 0, 1, 1 / ( 15 + 1 ) * 0.5, "trails/laser" )
+	ParticleEffectAttach("Rocket_Smoke_Trail", PATTACH_ABSORIGIN_FOLLOW, self, 0) // "rocket_smoke"
+	ParticleEffectAttach("vj_rocket_idle2", PATTACH_ABSORIGIN_FOLLOW, self, 0) // "smoke_burning_engine_01"
 	self:EmitSound("sfx/grenade_throw_1.wav")
 
 	self.Missile_Speed = 1500
-	self.Missile_TurnSpeed = 30
+	self.Missile_TurnSpeed = 45
+	self.Missile_TurnSpeed_Player = 20
 	self.Missile_Target = nil  
 	self.NextTargetFindT = 0   
-	self.Missile_LockingInitial = false
 	self.Time_BeforeRocketActive = CurTime() + 1
 	self.Time_BeforeRocketDeactive = self.Time_BeforeRocketActive + 5
 
 	-- 初始锁定主人在发射导弹时的当前目标
 	local Owner = self:GetOwner()
 	if IsValid(Owner) then
-		print(Owner)
 		if IsValid(Owner:GetEnemy()) then
-			print(Owner:GetEnemy())
 			self.Missile_Target = Owner:GetEnemy()
-			self.Missile_LockingInitial = true 
+			self:EmitSound("buttons/blip1.wav", 75, 120, 0.4)
 		end
 	end
 end
 
----------------------------------------------------------------------------------------------------------------------------------------------
--- 使用冒号声明，确保 self 隐式传入
 function ENT:FindNewTargetInCone()
 	local owner = self:GetOwner()
 	if !IsValid(owner) then return nil end
@@ -75,8 +73,7 @@ function ENT:FindNewTargetInCone()
 	local closestTarget = nil
 	local closestDist = 999999 
 
-	-- 圆锥检索：前方 60 度圆锥、距离 2500 内的实体
-	local coneEnts = ents.FindInCone(myPos, myForward, 2500, 60)
+	local coneEnts = ents.FindInCone(myPos, myForward, 2500, math.cos(math.rad(60)))
 
 	for _, ent in pairs(coneEnts) do
 		if IsValid(ent) and (ent:IsNPC() or ent:IsPlayer()) and ent:Health() > 0 and ent != self and ent != owner then
@@ -106,11 +103,13 @@ end
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 function ENT:CustomOnThink()
-	if CurTime() < self.Time_BeforeRocketActive then return end
+	if CurTime() < self.Time_BeforeRocketActive or self:WaterLevel() != 0 then return end
 	local phys = self:GetPhysicsObject()
 	if !IsValid(phys) then return end
 
 	if CurTime() > self.Time_BeforeRocketDeactive then
+		self:StopParticles()
+		ParticleEffectAttach("Rocket_Smoke_Trail", PATTACH_ABSORIGIN_FOLLOW, self, 0)
 		phys:Wake()
 		phys:EnableGravity(true) -- 关闭重力
 		phys:SetBuoyancyRatio(0)
@@ -124,11 +123,6 @@ function ENT:CustomOnThink()
 	-- 1. 动态检查当前目标是否失效（断开、死亡、或无敌）
 	if !IsValid(self.Missile_Target) or !self.Missile_Target:Alive() then
 		
-		-- 如果原本有初始目标，现在它死了/没了，解除初始锁定标记，允许进入60度视野索敌流程
-		if self.Missile_LockingInitial then
-			self.Missile_LockingInitial = false
-		end
-		
 		self.Missile_Target = nil -- 彻底清除当前目标
 		
 		-- 2. 只有在没有初始目标（或初始目标已死）的情况下，才允许每 0.25 秒进行前方 60 度新目标检索
@@ -138,8 +132,8 @@ function ENT:CustomOnThink()
 			end
 			local newEnemy = self:FindNewTargetInCone()
 			if IsValid(newEnemy) then
-				self.Missile_Target = newEnemy -- 成功移情别恋新目标！
-				self:EmitSound("buttons/blip1.wav", 75, 120, 0.4) -- 播放清脆的雷达锁定提示音
+				self.Missile_Target = newEnemy
+				self:EmitSound("buttons/blip1.wav", 75, 120, 0.4)
 			end
 			self.NextTargetFindT = CurTime() + 0.1
 		end
@@ -152,7 +146,12 @@ function ENT:CustomOnThink()
 		local desiredDir = (targetPos - self:GetPos()):GetNormalized()
 		
 		-- 使用 LerpVector 在当前方向与理想方向间平滑切入，模拟转弯角度限制
-		targetDir = LerpVector(self.Missile_TurnSpeed * FrameTime(), currentDir, desiredDir):GetNormalized()
+		if (self.Missile_Target:IsPlayer()) then
+			targetDir = LerpVector(self.Missile_TurnSpeed_Player * FrameTime(), currentDir, desiredDir):GetNormalized()
+		else
+			targetDir = LerpVector(self.Missile_TurnSpeed * FrameTime(), currentDir, desiredDir):GetNormalized()
+		end
+		
 	else
 		-- 没有任何有效目标：targetDir 沿用当前的 currentDir，直线飞行直至碰撞
 	end

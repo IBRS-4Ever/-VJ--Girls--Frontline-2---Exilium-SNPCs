@@ -9,8 +9,10 @@ SWEP.Category = "GFL2"
 SWEP.WorldModel = "models/weapons/w_peri_mp5.mdl"
 util.PrecacheModel(SWEP.WorldModel)
 SWEP.HoldType = "smg"
-	-- NPC Settings ---------------------------------------------------------------------------------------------------------------------------------------------
-SWEP.NPC_NextPrimaryFire = 0.1
+-- NPC Settings ---------------------------------------------------------------------------------------------------------------------------------------------
+SWEP.NPC_NextPrimaryFire = 0.5
+SWEP.NPC_TimeUntilFire = 0.1
+SWEP.NPC_TimeUntilFireExtraTimers = {0.1,0.2}
 SWEP.NPC_ReloadSound = {"weapons/smg/reload.wav"}
 SWEP.NPC_HasSecondaryFire = false
 	-- Primary Fire ---------------------------------------------------------------------------------------------------------------------------------------------

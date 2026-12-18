@@ -19,7 +19,7 @@ ENT.Turrets = {}
 function ENT:CustomOnAlert(ent) 
 	if #self.Turrets >= 4 then self.Turrets[1]:Remove() table.remove(self.Turrets, 1) end
 	local Pos = self:GetPos()
-	local Turret = ents.Create("npc_vj_gfl2_andoris_turret")
+	local Turret = ents.Create("npc_vj_gfl2_elmo_andoris_turret")
 	Turret:SetPos(Pos+self:GetForward() * 50)
 	Turret:SetAngles(self:GetAngles())
 	Turret:SetOwner(self)
